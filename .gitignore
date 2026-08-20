@@ -1,0 +1,36 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+
+# Signing material — never commit these
+*.p12
+*.pem
+*.cer
+*.certSigningRequest
+*.csr
+*.mobileprovision
+*.p8
+*.key
+an.p12.txt
+profile.txt
+key.txt
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+
+# Local prototype scratch
+.preview/

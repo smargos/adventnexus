@@ -1,0 +1,20 @@
+# Keep LF in the repo for everything text. Critical for the GitHub Actions
+# workflows: CRLF inside a `run: |` block makes bash on the macOS runner fail
+# with "$'\r': command not found".
+* text=auto eol=lf
+
+*.swift    text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+*.sh       text eol=lf
+*.json     text eol=lf
+*.md       text eol=lf
+*.plist    text eol=lf
+*.pbxproj  text eol=lf
+*.xcscheme text eol=lf
+*.xcworkspacedata text eol=lf
+
+# Binary
+*.png binary
+*.jpg binary
+*.pdf binary
